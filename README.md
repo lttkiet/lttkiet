@@ -1,6 +1,8 @@
 <h1 align="center">Hi, I'm Kiet 👋</h1>
 
-<p align="center">I build software across C++, Python, Rust, and web projects.</p>
+<p align="center"><strong>Desktop tools, developer utilities, and interactive simulations.</strong></p>
+
+<p align="center">I work with C++, Python, Rust, and TypeScript to build useful software across platforms.</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/lttkiet/">
@@ -13,34 +15,37 @@
 
 ---
 
-### Featured projects
+### Selected projects
 
 <table>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/lttkiet/cpct">cpct</a></h3>
-      <p>C++17 archive library and CLI with automatic format detection. Supports ZIP, TAR, GZIP, BZIP2, XZ, ZSTD, 7z, and RAR, plus encrypted ZIPs and split volumes.</p>
+      <p>C++17 archive library and CLI for compressing, extracting, inspecting, and verifying archives. Includes automatic format detection, encrypted ZIPs, and split volumes.</p>
       <p><strong>C++17 · CLI · Compression</strong></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/lttkiet/kepler-simulation">Kepler Simulation</a></h3>
-      <p>Interactive Three.js model of a planet orbiting the Kepler-16 binary stars. Scrub the year, orbital position, and time of day to explore daylight and lunar illumination.</p>
+      <p>Explore daylight and lunar illumination on an Earth-like planet orbiting the Kepler-16 binary stars. Scrub time or play the interactive Three.js simulation.</p>
       <p><strong>Three.js · JavaScript · Astronomy</strong></p>
+      <p><a href="https://lttkiet.github.io/kepler-simulation/">Try the live demo →</a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/lttkiet/excalidraw-desktop">Excalidraw Desktop</a></h3>
-      <p>Offline drawing app built with Tauri and Excalidraw. Uses the standard <code>.excalidraw</code> format, keeps a local recovery draft, and provides Windows and Linux installers.</p>
-      <p><strong>Tauri · Rust · Desktop</strong></p>
+      <p>Offline Excalidraw editor for Windows and Linux. Saves standard <code>.excalidraw</code> files and keeps a separate local recovery draft.</p>
+      <p><strong>Tauri · Rust · TypeScript</strong></p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/lttkiet/harbor-crm">Harbor CRM</a></h3>
-      <p>Customer and operations app for purchasing, transport, and payment workflows. Includes role-based staff access and barcode-driven warehouse inventory tasks.</p>
-      <p><strong>React · TypeScript · NestJS · PostgreSQL</strong></p>
+      <h3><a href="https://github.com/lttkiet/android-webcam">Android Webcam</a></h3>
+      <p>Turn an Android phone into a virtual webcam for Linux and Windows over USB, Wi-Fi, or Bluetooth. Includes a desktop preview, image controls, snapshots, and recording.</p>
+      <p><strong>Python · PySide6 · OpenCV · Android</strong></p>
     </td>
   </tr>
 </table>
+
+<p align="center"><a href="https://github.com/lttkiet?tab=repositories">Browse all public projects →</a></p>
 
 ### Technologies
 
